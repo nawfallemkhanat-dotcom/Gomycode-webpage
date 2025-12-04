@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+}
+.nav ul{
+    list-style-type: none;
+    background-color: grey;
+    padding: 30px;
+    margin:0px;
+    overflow: hidden;
+    font-size: 20px;
+}
+
+.nav li{
+    float: left;
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+
+.nav a:hover{
+    background-color: rgb(168, 168, 168);
+}
+.hero{ 
+    background-color: rgb(128, 128, 128);
+    background-image:url(Untitled-design-4.png);
+    background-position: top;
+    padding-top: 300px;
+    padding-bottom: 400px;
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+.hero-content h2{
+    color: white;
+    font-size:90px;
+    width: 45%;
+    margin-bottom: 10px;
+    margin-left: 60px;
+}
+
+.hero-content p{
+    color: white;
+    font-size: 30px;
+    width: 30%;
+    margin-left: 60px;
+}
+
+.btn1{
+    display: flex;
+    border-radius: 6px;
+    margin-left: 68px;
+    margin-top: 30px;
+    padding: 14px;
+    width: 10%;
+    list-style-type: none;
+}
+.btn1 a{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
