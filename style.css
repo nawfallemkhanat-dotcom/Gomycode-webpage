@@ -60,6 +60,12 @@
 .btn1 a{
     text-decoration: none;
     color: black;
-    text-align: center;
-}
+    padding-left: 20%;
+    font-size: 15px;
+    font-weight: bold;
+    }
 
+.btn1 a:hover{
+    color: rgb(175, 152, 152);
+}
+    
